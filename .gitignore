@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Generated videos
+*.mp4
+*.webm
+
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Editors
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Claude Code auto-memory (user-specific)
+.claude/memory/

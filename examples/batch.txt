@@ -1,0 +1,18 @@
+# Batch Prompts — One prompt per line
+# Use with a loop:  while IFS= read -r prompt; do ... done < batch.txt
+# Lines starting with # are comments and should be skipped.
+
+# Macro nature shot — extreme close-up with shallow depth of field
+A dewdrop slowly rolls down a vibrant green leaf in early morning light, refracting a tiny rainbow. Macro lens, extreme close-up, shallow depth of field, photorealistic.
+
+# Urban timelapse feel — fast-paced city energy
+Bustling Tokyo intersection at night, crowds crossing in every direction under a canopy of glowing neon signs. Overhead aerial shot, long exposure light trails from traffic, cyberpunk color palette.
+
+# Stylized animation — clay/stop-motion aesthetic
+A tiny clay fox carefully stacks colorful wooden blocks into a tower, which wobbles and topples over. The fox tilts its head, puzzled. Stop-motion claymation style, warm studio lighting, medium shot.
+
+# Underwater cinematic — fluid slow motion
+A sea turtle glides gracefully through a sunlit coral reef, schools of iridescent fish parting around it. Shafts of light ripple through crystal-clear turquoise water. Underwater cinematography, slow motion, wide angle.
+
+# Sci-fi establishing shot — grand scale with VFX feel
+A massive generation ship emerges slowly from behind a ringed gas giant, sunlight catching its metallic hull. Tiny shuttle craft drift alongside. Camera tracks backward to reveal the planet's scale. Photorealistic, anamorphic widescreen, deep space lighting.
